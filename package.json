@@ -1,0 +1,10 @@
+{
+  "name": "nightshift-demo-target",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sample repo with safe SonarQube code smells, for the Night Shift crew + Tirion to fix on camera.",
+  "scripts": {
+    "test": "node src/demo.test.mjs"
+  }
+}
