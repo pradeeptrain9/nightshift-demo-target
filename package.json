@@ -5,6 +5,6 @@
   "type": "module",
   "description": "Sample repo with safe SonarQube code smells, for the Night Shift crew + Tirion to fix on camera.",
   "scripts": {
-    "test": "node src/demo.test.mjs"
+    "test": "node src/demo.check.mjs"
   }
 }

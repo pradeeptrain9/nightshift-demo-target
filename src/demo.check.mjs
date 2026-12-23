@@ -1,5 +1,5 @@
 // Behaviour tests. These must keep passing after the smells are removed — the fixes are
-// cleanups, not behaviour changes. Run: node src/demo.test.mjs
+// cleanups, not behaviour changes. Run: node src/demo.check.mjs
 import assert from "node:assert/strict";
 import { slugify, titleCase, truncate } from "./strings.mjs";
 import { clampPositive, sum, average } from "./numbers.mjs";
